@@ -1,0 +1,23 @@
+{
+  "name": "tp04-primer-servidor-con-node-y-express",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Linkstaer/TP04-Primer-servidor-con-Node-y-Express#readme",
+  "bugs": {
+    "url": "https://github.com/Linkstaer/TP04-Primer-servidor-con-Node-y-Express/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Linkstaer/TP04-Primer-servidor-con-Node-y-Express.git"
+  },
+  "license": "ISC",
+  "author": "Nicolas Navarro, Joaquín Medina",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
